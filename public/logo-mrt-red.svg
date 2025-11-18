@@ -1,0 +1,19 @@
+<svg width="420" height="140" viewBox="0 0 420 140" xmlns="http://www.w3.org/2000/svg">
+  <!-- MRT + supplier -->
+  <g fill="#C8102E" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-style="italic">
+    <text x="8" y="60" font-size="58" letter-spacing="2">MRT</text>
+    <text x="20" y="106" font-size="40">supplier</text>
+    <!-- underline -->
+    <rect x="8" y="115" width="230" height="5" rx="2.5" />
+  </g>
+
+  <!-- Co.,Ltd -->
+  <text x="250" y="108"
+        font-family="Helvetica, Arial, sans-serif"
+        font-size="26"
+        fill="#111111"
+        font-weight="500"
+        letter-spacing="0.5">
+    Co.,Ltd
+  </text>
+</svg>
